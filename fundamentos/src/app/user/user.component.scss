@@ -1,0 +1,62 @@
+.contenedor {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+
+  button {
+    padding: 10px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+
+  .btn-cargar, .btn-borrar {
+    background-color: #73a9e7;
+    &:hover:not(:disabled) { background-color: #4a6b91; }
+  }
+
+  .card-content {
+    margin-top: 10px;
+  }
+
+  .lista-card {
+    background: rgb(204, 223, 245);
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+
+    .item {
+      padding: 16px 20px;
+      font-size: 20px;
+      border-bottom: 5px solid #ffffff;
+    }
+  }
+
+  .no-datos, .estado-footer {
+    color: #000000;
+    font-size: 16px;
+  }
+
+  .no-datos {
+    font-size: 18px;
+    padding: 10px 0;
+  }
+
+  .divisor {
+    height: 1px;
+    background-color: #4d6a8d;
+    margin: 30px 0;
+    border: 0;
+  }
+}
